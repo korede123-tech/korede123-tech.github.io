@@ -135,7 +135,15 @@ function CaseStudy({ project, onClose }: { project: Project; onClose: () => void
         <Gallery key={project.id} project={project} />
         <div className="mt-8 grid gap-7 md:grid-cols-[2fr_1fr]">
           <div className="grid gap-6">
-            {project.notes.map((note) => <section key={note.title}><h3 className="text-2xl font-bold tracking-tight">{note.title}</h3><p className="mt-1 max-w-[64ch] leading-relaxed text-muted">{note.text}</p></section>)}
+            {project.notes.map((note) => {
+              const [before, after] = note.emphasis ? note.text.split(note.emphasis) : [note.text]
+              return (
+                <section key={note.title}>
+                  <h3 className="text-2xl font-bold tracking-tight">{note.title}</h3>
+                  <p className="mt-1 max-w-[64ch] leading-relaxed text-muted">{before}{note.emphasis && <em>{note.emphasis}</em>}{after}</p>
+                </section>
+              )
+            })}
           </div>
           <aside className="border-t border-rule pt-4 md:border-t-0 md:border-l md:pt-0 md:pl-6">
             <p className={kicker}>Disciplines</p>

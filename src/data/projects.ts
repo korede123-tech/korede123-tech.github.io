@@ -5,7 +5,7 @@ export type Frame = { id: string; caption: string; src?: string }
 export type Project = {
   id: string; name: string; subtitle: string; when: string; where?: string
   tags: Exclude<Filter, 'All work'>[]; intro: string
-  notes: { title: string; text: string }[]; stack?: string[]; gallery: Frame[]
+  notes: { title: string; text: string; emphasis?: string }[]; stack?: string[]; gallery: Frame[]
   links?: { text: string; url: string }[]
 }
 
@@ -41,9 +41,9 @@ export const projects: Project[] = [
     tags: ['Art & Creative Tech', 'AI & Data', 'Research'],
     intro: 'An AI voice reconstruction experiment about cultural memory, centered on the voice of the late curator Bisi Silva.',
     notes: [
-      { title: 'The archive', text: 'Developed during a CCA Lagos Archive Residency, the experiment used AI speech synthesis to ask what technology can contribute to cultural preservation and how archival material can be encountered in new ways.' },
-      { title: 'My contribution', text: 'I worked as MediaPipe Interaction & AI Developer on the project. Private archive materials are available on request through CCA Lagos.' },
-      { title: 'Research context', text: 'Building on my previous work reconstructing the voice of the late Nigerian curator Bisi Silva and developing conversational AI systems, I want to investigate whether human perceptions of digital minds arise from observable behavioural characteristics rather than evidence of consciousness itself.' },
+      { title: 'The archive', text: 'Developed during my archive residency with the Centre for Contemporary Art (CCA) Lagos and Goethe-Institut, Bisi Silva Digital Reimagining explores the intersection of artificial intelligence, cultural memory and archival preservation. The project transforms archival voice recordings of the late Nigerian curator Bisi Silva into an interactive conversational experience, allowing audiences to engage with African contemporary art through a digitally reconstructed voice.', emphasis: 'Bisi Silva Digital Reimagining' },
+      { title: 'My contribution', text: 'As a MediaPipe Interaction & AI Developer, I worked on archival audio processing, AI voice synthesis, conversational system development and interactive technology integration. Using ElevenLabs and OpenAI language models, I developed a system that enables real-time spoken interactions with a digital representation of Bisi Silva.' },
+      { title: 'Beyond the archive', text: 'The project explores how emerging technologies can transform static archives into interactive cultural experiences. It also raises critical questions about digital identity, consent, authenticity and the ethical implications of reconstructing human voices through artificial intelligence. Rather than replacing the original archive, the work proposes another way of encountering, engaging with and preserving cultural memory.' },
     ],
     stack: ['MediaPipe', 'AI speech synthesis'],
     gallery: frames([['044', 'Visitor viewing materials at CCA Lagos'], ['045', 'Tablet display in the archive exhibition'], ['046', 'Visitors inside the exhibition'], ['043', 'Black-and-white archival photograph'], ['042', 'Map from the project documentation']]),
