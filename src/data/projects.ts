@@ -43,10 +43,11 @@ export const projects: Project[] = [
     notes: [
       { title: 'The archive', text: 'Developed during a CCA Lagos Archive Residency, the experiment used AI speech synthesis to ask what technology can contribute to cultural preservation and how archival material can be encountered in new ways.' },
       { title: 'My contribution', text: 'I worked as MediaPipe Interaction & AI Developer on the project. Private archive materials are available on request through CCA Lagos.' },
+      { title: 'Research context', text: 'Building on my previous work reconstructing the voice of the late Nigerian curator Bisi Silva and developing conversational AI systems, I want to investigate whether human perceptions of digital minds arise from observable behavioural characteristics rather than evidence of consciousness itself.' },
     ],
     stack: ['MediaPipe', 'AI speech synthesis'],
     gallery: frames([['044', 'Visitor viewing materials at CCA Lagos'], ['045', 'Tablet display in the archive exhibition'], ['046', 'Visitors inside the exhibition'], ['043', 'Black-and-white archival photograph'], ['042', 'Map from the project documentation']]),
-    links: [{ text: 'CCA Lagos Archives', url: 'https://www.ccalagosarchives.org/' }],
+    links: [{ text: 'Explore Memory Map', url: 'https://memorymap.vercel.app/' }],
   },
   {
     id: 'unseen-scars', name: 'Unseen Scars', subtitle: 'Do We See Their Tears?', when: '2024',
