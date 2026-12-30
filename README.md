@@ -29,9 +29,16 @@ The production output is written to `dist/`. Preview serves that built output lo
 
 ### GitHub Pages
 
-The repository is `korede123-tech/rasak.github.io`, so its GitHub Pages project URL is `https://korede123-tech.github.io/rasak.github.io/`. The workflow in `.github/workflows/deploy-pages.yml` builds with that repository path and deploys `dist/` whenever code is pushed to `main`.
+The repository is `korede123-tech/rasak.github.io`, so its GitHub Pages project URL is `https://korede123-tech.github.io/rasak.github.io/`. Pages publishes the built `dist/` files from the `gh-pages` branch.
 
-In the repository settings, open **Pages** and choose **GitHub Actions** as the build and deployment source. After the workflow succeeds, the portfolio is served at `https://korede123-tech.github.io/rasak.github.io/`.
+To publish an update from macOS or Linux, build with the repository path and push the build output to the Pages branch:
+
+```sh
+VITE_BASE_PATH=/rasak.github.io/ npm run build
+git subtree push --prefix dist origin gh-pages
+```
+
+The repository's Pages source should be set to **Deploy from a branch**, branch **`gh-pages`**, folder **`/ (root)`**.
 
 ### Vercel
 
