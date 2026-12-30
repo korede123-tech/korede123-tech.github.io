@@ -29,9 +29,9 @@ The production output is written to `dist/`. Preview serves that built output lo
 
 ### GitHub Pages
 
-This is configured as the user site `https://rasak.github.io/`, so Vite uses the root base path `/`. The workflow in `.github/workflows/deploy-pages.yml` builds the app and deploys `dist/` whenever code is pushed to `main`.
+The repository is `korede123-tech/rasak.github.io`, so its GitHub Pages project URL is `https://korede123-tech.github.io/rasak.github.io/`. The workflow in `.github/workflows/deploy-pages.yml` builds with that repository path and deploys `dist/` whenever code is pushed to `main`.
 
-In the repository settings, open **Pages** and choose **GitHub Actions** as the build and deployment source. After the workflow succeeds, the portfolio is served at `https://rasak.github.io/`.
+In the repository settings, open **Pages** and choose **GitHub Actions** as the build and deployment source. After the workflow succeeds, the portfolio is served at `https://korede123-tech.github.io/rasak.github.io/`.
 
 ### Vercel
 
@@ -55,4 +55,4 @@ src/
 
 ## Environment variables
 
-No secrets or private credentials are required. `VITE_BASE_PATH` is an optional public build setting for static hosting; it is not a secret and defaults to `/`. Keep the root path for `rasak.github.io`.
+No secrets or private credentials are required. `VITE_BASE_PATH` is an optional public build setting for static hosting; it is not a secret and defaults to `/` for local builds and Vercel.
