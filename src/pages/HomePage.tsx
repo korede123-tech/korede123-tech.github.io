@@ -267,7 +267,7 @@ export default function App() {
               <p className="mt-3 max-w-[46ch] leading-relaxed">I work across audience insights, music data and digital strategy, using technology to research how music reaches and connects with listeners.</p>
             </div>
             <div className="border border-rule p-5 sm:p-7">
-              <p className={kicker}>Selected organisations</p>
+              <p className={kicker}>Organisations I have worked with</p>
               <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-6">
                 {organisations.map((org) => <li key={org.id} className="grid content-start gap-2 text-center"><div className="grid h-18 place-items-center bg-white p-2"><ArchiveImage frame={{ id: org.id, caption: org.name, ...(org.src ? { src: org.src } : {}) }} priority className="max-h-14 max-w-full object-contain" /></div><span className="text-sm font-semibold">{org.name}</span></li>)}
               </ul>
