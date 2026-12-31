@@ -29,12 +29,12 @@ The production output is written to `dist/`. Preview serves that built output lo
 
 ### GitHub Pages
 
-The repository is `korede123-tech/rasak.github.io`, so its GitHub Pages project URL is `https://korede123-tech.github.io/rasak.github.io/`. Pages publishes the built `dist/` files from the `gh-pages` branch.
+The repository is `korede123-tech/korede123-tech.github.io`, so the site is served at `https://korede123-tech.github.io/`. Pages publishes the built `dist/` files from the `gh-pages` branch.
 
 To publish an update from macOS or Linux, build with the repository path and publish the build output to the Pages branch:
 
 ```sh
-VITE_BASE_PATH=/rasak.github.io/ npm run build
+npm run build
 npx --yes gh-pages -d dist -b gh-pages
 ```
 
